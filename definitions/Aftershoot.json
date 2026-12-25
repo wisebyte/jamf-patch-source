@@ -4,8 +4,8 @@
   "publisher": "AfterShoot Private Limited",
   "appName": "Aftershoot.app",
   "bundleId": "com.electron.aftershoot",
-  "currentVersion": "2.27.0",
-  "lastModified": "2026-12-22T13:59:12Z",
+  "currentVersion": "2.27.1",
+  "lastModified": "2026-12-25T05:58:28Z",
   "requirements": [
     {
       "name": "Application Bundle ID",
@@ -16,6 +16,50 @@
     }
   ],
   "patches": [
+    {
+      "version": "2.27.1",
+      "releaseDate": "2026-12-24T17:56:10Z",
+      "standalone": true,
+      "minimumOperatingSystem": "10.15",
+      "reboot": false,
+      "killApps": [
+        {
+          "bundleId": "com.electron.aftershoot",
+          "appName": "Aftershoot.app"
+        }
+      ],
+      "components": [
+        {
+          "name": "Aftershoot",
+          "version": "2.27.1",
+          "criteria": [
+            {
+              "name": "Application Bundle ID",
+              "operator": "is",
+              "value": "com.electron.aftershoot",
+              "type": "recon",
+              "and": true
+            },
+            {
+              "name": "Application Version",
+              "operator": "is",
+              "value": "2.27.1",
+              "type": "recon",
+              "and": true
+            }
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "name": "Operating System Version",
+          "operator": "greater than or equal",
+          "value": "10.15",
+          "type": "recon"
+        }
+      ],
+      "dependencies": []
+    },
     {
       "version": "2.27.0",
       "releaseDate": "2026-12-21T16:07:29Z",
